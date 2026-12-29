@@ -1,5 +1,9 @@
 # What's new
 
+## 1.1.2
+
+- Fixed the installer stopping with "Error opening file for writing" when part of Uploft was still running.
+
 ## 1.1.1
 
 - Uploft can update itself. When there's a new version, it asks if you'd like to install it.

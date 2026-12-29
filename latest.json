@@ -1,6 +1,6 @@
 {
- "version": "1.1.1",
- "notes": "- Uploft can update itself. When there's a new version, it asks if you'd like to install it.\n- Your channels show their YouTube pictures on the left. Right-click one to choose your own.\n- Fixed an emoji in a video title cutting off the daily message.\n- Videos open faster while channel pictures and numbers are loading.",
- "size": 32691318,
- "sha256": "a50eb7cf8f19e41999fcea04e0f808a25876bb9eee351cfb5cc703655a992769"
+ "version": "1.1.2",
+ "notes": "- Fixed the installer stopping with \"Error opening file for writing\" when part of Uploft was still running.",
+ "size": 32687980,
+ "sha256": "7606b9c9381a6add26a9679eb3d04f28b2ab3f79110d60d3a7bb701257727aa0"
 }
