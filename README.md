@@ -2,9 +2,9 @@
 
 Uploft is a Windows app for people who run YouTube Shorts channels, especially more than one at a time. It keeps the videos you're making, your channel numbers and your next ideas in one place.
 
-**[Download the newest version](https://github.com/PinnyXD/UpLoft/releases/latest)**
+## [Download Uploft 1.1.1](https://github.com/PinnyXD/UpLoft/raw/main/download/Uploft-Setup-1.1.1.exe)
 
-This is an early preview. Uploft is still being built, and new versions and what changed are posted under Releases.
+This is an early preview. Uploft is still being built, and [what's new](CHANGES.md) is posted here with each version.
 
 ## What it does
 
@@ -24,8 +24,8 @@ This is an early preview. Uploft is still being built, and new versions and what
 
 ## Installing it
 
-1. Open the [newest version](https://github.com/PinnyXD/UpLoft/releases/latest) and download **Uploft.Setup.exe**.
-2. Double-click it. Windows may show "Windows protected your PC", because the app is new and isn't signed yet. Click **More info**, then **Run anyway**.
+1. Click the download link above.
+2. Double-click the file you downloaded. Windows may show "Windows protected your PC", because the app is new and isn't signed yet. Click **More info**, then **Run anyway**.
 3. It installs by itself and opens. After that, Uploft asks you when there's a new version.
 
 ## Good to know
@@ -33,5 +33,7 @@ This is an early preview. Uploft is still being built, and new versions and what
 - Works in 8 languages: English, Spanish, Portuguese, French, German, Italian, Indonesian and Turkish.
 - Your video list, saved numbers and chats are kept on your PC.
 - Google sign-in is read-only, so Uploft can't post or change anything on your channel.
+
+Uploft isn't open source. You're welcome to download it and use it, but please don't copy, change or sell it.
 
 Uploft isn't made by or connected to YouTube or Google.
