@@ -1,6 +1,0 @@
-{
- "version": "1.1.2",
- "notes": "- Fixed the installer stopping with \"Error opening file for writing\" when part of Uploft was still running.",
- "size": 32687980,
- "sha256": "7606b9c9381a6add26a9679eb3d04f28b2ab3f79110d60d3a7bb701257727aa0"
-}
