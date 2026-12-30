@@ -1,8 +1,8 @@
 {
- "version": "1.3.1",
- "size": 39551679,
- "nonce": "ebad13fc16392279b604baa3cd132e44",
- "box": "jKNq369myeHL5txw4HTybjfAdLQQHCNnr0GpdX11h0/+0vZOSN0Pjlvbvsxkm55vCLCoO6yQnQA2AlnK0LeOGJzvF8Bu+rtyaWLp8nxGlQaNvIVAm97vo1gCwwVEuW1RHWKu3P+nvMdbw5E5yHR43EJO6lDFehld4XiY27t29uE6WPdxbmjJbAspK7/rrchFQF/Md5SIJksKjBert7+S+agKAYmcXMaDCda+vWuCE7bliCWinktXpUjKYDBvjwKtOg3UIRoLDT25D0/Prh2eTeW+m4HwfiNqbZlmw+k9IqsuUUArsMmNYjFzwTq4VGdCYOGNJEebzbAN0Runy1dvM6QN4UJze1dgLTyIzo6oizy7IZT2",
- "box_mac": "12337ca7167e0946de19ad82a6240a4c36e787d8be7821f838625bca1f9fd107",
- "mac": "aefc80e56c9ea92ceb1dba9fd0f84e5eadf9dcadbe57f8b02b26b2f44fa9bbc5"
+ "version": "1.3.2",
+ "size": 39564489,
+ "nonce": "fc3eca8a6e49afd2ce21decc2eaa2611",
+ "box": "OAiUpDvzQQsaUqEAJJAMBaq2iG6z/jaBXM/Po4QKpmSz8uJ/J3qiNGxZbbsVOjhTvYwP17gY30NP5TQlPOjgpbUzC3iEghHf8c7QDfDroAWENk1+Vui97FTkXEF6Es71qoj5PLsbJ4HT2ScxFNzhi7PxKhyQdCSfujYoNuMKQVaP+IuO51R/eQhWAWRDw9RvqzzTjVdy03laKsu4CKsO0a0s6LJj9wwg6ghJPGvvn60/Mlq6cA7W/lH6skjnN8bP3027yMWm/y5uYs1Uho7OqqFbGv3ZMrkh1Nk9fhTa13ISdnsY1FgKsyMScJOu0U2iQMIH2AMHWZFq/xSG0OuJpJ7XynkydmQho+7j47TrSJQOv+E1DzIvCu7v4ztWuB4L1YWyorvnLw1NPXsCnIF09xk22v+EHofqIUV5I5RHQMX8lUzQmYJV6U5lJSgW/LCL2+sB0IyBSffZMJ84VpqqoGDqDkkB1a5rLSmf3jmwCs5VNe7sJZU+dKRmj7ELCYechyWka3ZWAn50Opx+3d8+ZhGUPaoeimClDW5he/NZRW8LAhm/UW19Cm43Mn0=",
+ "box_mac": "cbe7b791cda156acf708ff1da6303ff00984d0721e7567692570ad3d69bc0cf7",
+ "mac": "8ffe47d51955865d276be64b1b705a319f902f7fe1426b0ab8afb321c1a1e100"
 }
