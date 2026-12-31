@@ -22,11 +22,20 @@ Uploft isn't out yet. It's still being built and tested, so there's no download 
 
 **Chat.** Connect your own AI and ask about your videos and channels.
 
+**Rooms.** Talk with other people who use Uploft.
+
 ## Good to know
 
 - Works in 8 languages: English, Spanish, Portuguese, French, German, Italian, Indonesian and Turkish.
 - Your video list, saved numbers and chats are kept on your PC.
 - Google sign-in is read-only, so Uploft can't post or change anything on your channel.
+
+## Privacy and terms
+
+- [Privacy Policy](PRIVACY.md)
+- [Terms and Conditions](TERMS.md)
+
+If you sign in with Google, Uploft only reads your channel's name and statistics to show you your numbers, and to give you a place on the leaderboard if you join it.
 
 Uploft isn't open source. Please don't copy, change or sell it.
 
