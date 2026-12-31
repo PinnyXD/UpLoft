@@ -23,6 +23,8 @@ Your videos, titles, scripts, dates, progress, settings, picture, chats, what yo
 | When you agreed to our terms | To keep a record of the agreement | Until you delete your account |
 | Your referral code, which account invited you, and whether that person's first payment went through | To give rewards in the referral program (see section 6) | Until you delete your account |
 | What you write in the rooms, with the time, your names and your plan | To show it to the people in that room, and to act on messages that break the rules (see section 7) | Until it makes room for newer messages or you delete your account |
+| Private messages you send to friends, with the time | To show them to the two of you (see section 7) | Until they make room for newer messages, or one of you deletes their account |
+| People you blocked | To keep them from messaging you or asking to be friends | Until you unblock them or one of you deletes their account |
 | Your friends, and friend requests you sent or received | To show your friends list (see section 7) | Until one of you removes it or deletes their account |
 | Whether you have Uploft open | To show your friends that you're online | A few minutes |
 
@@ -60,11 +62,13 @@ What you write in a room can be read by everyone who can open that room, togethe
 
 Anyone with an Uploft account can open your profile by clicking your name. It shows your display name, your @username, your plan, the month you joined and, only while you're on the leaderboard, your place and total views. It never shows your email address or your channels.
 
-You become friends when one of you asks and the other accepts. Only friends can see when you're online. If you decline a request, we don't tell the person who asked.
+You become friends when one of you asks and the other accepts. Only friends can see when you're online. If you decline a request or block someone, we don't tell them.
+
+Friends can send each other private messages. Other people using Uploft can't see them. They aren't end-to-end encrypted: they're stored on our server, so the developer is technically able to read them. We only look at private messages if we need to act on a report, fix a problem or follow the law. Don't send passwords or payment details.
 
 ## 8. Who else handles your data
 
-- **Google:** stores our account list, the room messages and the friends lists, and sends the login codes, so it receives your email address and the code.
+- **Google:** stores our account list, the room messages, the private messages and the friends lists, and sends the login codes, so it receives your email address and the code.
 - **Payment provider:** handles your payment. We don't receive your card number.
 
 They may only use the data to provide their service to us. We also share data if the law requires it, or with a company that takes over the Service, which must keep to this policy.
@@ -81,7 +85,7 @@ Our providers may store data in the United States or other countries. Where the 
 
 ## 11. Your rights and choices
 
-You can see your email address, names and plan in the app, change your names, remove friends and leave the leaderboard. You can delete your account in the app under Account and security, which removes your data from our account database right away, including everything you wrote in the rooms. Google may keep older versions of its files for a while. We don't use those to look up deleted accounts.
+You can see your email address, names and plan in the app, change your names, remove friends and leave the leaderboard. You can delete your account in the app under Account and security, which removes your data from our account database right away, including everything you wrote in the rooms and all your private chats. Google may keep older versions of its files for a while. We don't use those to look up deleted accounts.
 
 You can also ask us for a copy of your data, a correction, deletion, or that we stop using it for a certain purpose. Email uploftapp@gmail.com. We answer within 30 days and won't treat you differently for asking. You may also complain to your local data protection authority.
 

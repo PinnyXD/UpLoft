@@ -49,7 +49,7 @@ You agree not to:
 - copy, change, take apart or reverse engineer the app, except where the law allows it despite this rule
 - attack, overload or try to break into our systems
 - pick a username or display name that insults others, pretends to be someone else or uses a name you have no right to
-- post slurs, threats, sexual content, spam, links or other people's private information in the rooms, or harass anyone there
+- post slurs, threats, sexual content, spam, links or other people's private information in the rooms, or harass anyone there or in private messages
 - send false view numbers to the leaderboard
 - use the Service to break the law, YouTube's rules or anyone else's rights
 
@@ -63,7 +63,7 @@ Your YouTube key comes from Google and is subject to Google's terms. If you conn
 
 ## 10. Your content
 
-Your videos, titles, scripts, chats with an AI and settings belong to you. They stay on your PC, and we don't receive them. What you write in the rooms is yours too, and you let us store it and show it to the people in that room. Back up anything you can't afford to lose.
+Your videos, titles, scripts, chats with an AI and settings belong to you. They stay on your PC, and we don't receive them. What you write in the rooms and in private messages is yours too, and you let us store it and show it to the people it's meant for. Back up anything you can't afford to lose.
 
 ## 11. Privacy
 
