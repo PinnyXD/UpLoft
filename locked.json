@@ -1,8 +1,8 @@
 {
- "version": "1.4.1",
- "size": 39678948,
- "nonce": "1de444f1286a503d49a9143795536460",
- "box": "yhYfCfczDtdClK6RCkPDCzdPRS5d3faNKHp/WpKmGjVO+f0Lzmt2CvJwYQBeTnGc0ZCitpzlBcwsmYanv+VfFJ1A3HW7Z3k9/fz99VvzqgVxGmvhIHD4ryDC8Mnc+i/E/3iXqQizoNqKfWO77j71FbIX6md6I1lFXw==",
- "box_mac": "3d46d010b3c4c1746bc75a581473f8790e6a7b760ccc144ad945361d5a4be881",
- "mac": "aa2924994cb4e5907ab72dac324676a1900fed4eff2dcfa5c8cc868c028c35f3"
+ "version": "1.5.0",
+ "size": 39719765,
+ "nonce": "f4abd1c6f3fa31ebde9d13a58d312133",
+ "box": "L7FEuoIOtDDyNE07+5llhpaeYi3pJ0mWTz3jR0pG3mcpirPCYiYbLsCiWuX/9wVzsUhfy8rOozl93uKmYMi9P2tchE3atdq3IUgSdOBW/fS+YDHxV7WESPRx7RgChCqekL8OuiUradYkbekIGNq7ZqLUs8fvLAYGK4X/yhsBI/prxXur0w7csUESwUQus/bNIhMnl+gIbzw9ZsTqpRh3jD5ZPeepsE6ySK5nJMSytTJoQZG5dI3L1o6HSveu+48JCnPIkmZbPk/aVFXm8HacNl/CjsAPMclgPvZ280vLzBZOX6Ow7gG/yJbetADBYtTBtuIDbIN2IjCtGNPNKRmhvja6/Ocz1jVE2xM4ry03G6x3IdwG+ybrWaNw9+21c8f7+oBFh8izmjTpHZTADAMoxVCDXm3KTXYb81LZU2Go6mUpYi0kPaw+aF0kbp8/oz34qwsQ9PsZwF3vKqNGbapOspfozBSseIn60Jnz46DRirCk6v707vYhkufdks4tswr6qjmhRO22iCBR7Zyan86WTUBrfTEayoh53q6kQPTUJbBSQCyk+f53ZrLCPeaUxdbGpXgAs3bMQr/OG7O2oeFu0oQ9Yi9Wh4yS8/N65nGBfTJEFTH0vfLjomYNj2R7ecFTlJUzUfgJ4oQ7B6uQ5O6fRQ==",
+ "box_mac": "4a45a97b7015881e1c67856d5706bf6df15615d1ce55afc15ef18c170faf08ac",
+ "mac": "b29384dad9194d76c0499e43474a6c698f76eddb329ce1e2b0da8092b9148b64"
 }
