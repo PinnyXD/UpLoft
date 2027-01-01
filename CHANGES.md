@@ -1,5 +1,12 @@
 # What's new
 
+## 1.6.2
+
+- Messages in the rooms and private chats show up the moment you send them, and removed ones are gone at once
+- You can send several in a row without waiting
+- A message that couldn't go out says so, and one click sends it again
+- New messages from other people show up sooner
+
 ## 1.6.1
 
 - The AI doesn't keep you waiting: when it's busy or hangs, Uploft asks another model on the same key within seconds

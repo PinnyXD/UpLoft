@@ -1,6 +1,6 @@
 {
- "version": "1.6.1",
- "notes": "- The AI doesn't keep you waiting: when it's busy or hangs, Uploft asks another model on the same key within seconds\n- It thinks less before it starts to answer, and it says what it's doing\n- New quick voices that start talking right away, without gaps, also on a slower PC\n- The mic works within a moment, hears microphones that are turned down low, and finds the right one when yours is off\n- Connecting a key: Uploft works out which AI it's from and tells you what's wrong when it doesn't work\n- Keys for ChatGPT, Gemini and Grok work with their newest models",
- "size": 39750209,
- "sha256": "8ed46562092da83eeedc7e102fd5dc8791f2fd9ab27a422de1af6d35f24a9c5b"
+ "version": "1.6.2",
+ "notes": "- Messages in the rooms and private chats show up the moment you send them, and removed ones are gone at once\n- You can send several in a row without waiting\n- A message that couldn't go out says so, and one click sends it again\n- New messages from other people show up sooner",
+ "size": 39770701,
+ "sha256": "f52a502c98bbd01bde291308cf5deb08a9838ead905ddebf724a237136bcc731"
 }
