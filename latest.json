@@ -1,0 +1,6 @@
+{
+ "version": "1.6.0",
+ "notes": "- Private messages: click a friend's name in the rooms, then Message\n- Your private chats are in a list on the left, next to the rooms, with a number when something new came in\n- Block somebody from their profile. They aren't told\n- If somebody takes back a friend request, adding them later needs their yes again",
+ "size": 39730290,
+ "sha256": "5d278399e52f61677d41276aa602bdb8166d986fc5ff71de204c46ffff3e0c27"
+}
