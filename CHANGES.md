@@ -1,5 +1,14 @@
 # What's new
 
+## 1.6.1
+
+- The AI doesn't keep you waiting: when it's busy or hangs, Uploft asks another model on the same key within seconds
+- It thinks less before it starts to answer, and it says what it's doing
+- New quick voices that start talking right away, without gaps, also on a slower PC
+- The mic works within a moment, hears microphones that are turned down low, and finds the right one when yours is off
+- Connecting a key: Uploft works out which AI it's from and tells you what's wrong when it doesn't work
+- Keys for ChatGPT, Gemini and Grok work with their newest models
+
 ## 1.6.0
 
 - Private messages: click a friend's name in the rooms, then Message

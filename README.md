@@ -2,7 +2,7 @@
 
 Uploft is a Windows app for people who run YouTube Shorts channels, especially more than one at a time. It keeps the videos you're making, your channel numbers and your next ideas in one place.
 
-## [Download Uploft 1.6.0](https://github.com/PinnyXD/UpLoft/raw/main/download/Uploft-Setup-1.6.0.exe)
+## [Download Uploft 1.6.1](https://github.com/PinnyXD/UpLoft/raw/main/download/Uploft-Setup-1.6.1.exe)
 
 This is an early test version for Windows, and it's still being built. Paid plans aren't open yet, so Uploft can't charge you. You can see [what's new](CHANGES.md) in each version, or follow [@uploftapp](https://x.com/uploftapp) on X.
 
