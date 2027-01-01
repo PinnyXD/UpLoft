@@ -18,6 +18,8 @@ You are responsible for what happens under your account. Tell us at uploftapp@gm
 
 We give you a personal, limited, non-exclusive, non-transferable license to install and use Uploft on the number of PCs your plan covers, for as long as you follow these terms. The app is licensed, not sold. We keep all rights we don't give you here. Open-source parts of the app come under their own licenses, and nothing here limits your rights under those licenses.
 
+The quick voices that read answers out loud are Supertonic 2 by Supertone, under the [OpenRAIL-M license](https://huggingface.co/Supertone/supertonic-2/blob/main/LICENSE). Its Attachment A lists what the voices may not be used for, such as breaking the law, harming or deceiving people, harassing someone, or pretending to be a real person without their consent. By using these voices you agree to follow that list. A copy is in the app's licenses folder.
+
 ## 4. Plans and limits
 
 Each plan covers a set number of YouTube channels and PCs, shown on the plan screen and on our website. The Free plan allows one free account per PC. To apply these limits, the app creates a scrambled ID for each PC and sends it to our server when you log in.
